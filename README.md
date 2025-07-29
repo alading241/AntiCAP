@@ -1,21 +1,22 @@
 <div align="center">
 
-<img src="https://img.picui.cn/free/2025/05/30/6839b133eec65.png" alt="logo" width="200" height="200">
+<img src="https://free.picui.cn/free/2025/07/04/6867ef499899c.png" alt="logo" width="200" height="200">
 
 # AntiCAP
 
-<strong>多类型验证码识别</strong>
+<strong>Version:3.1.3</strong>
 
-<strong>开源学习项目，不承担法律责任。</strong>
+<strong>多类型验证码识别，开源学习项目，不承担法律责任。</strong>
 
-| 类型         | 状态 | 描述                                         |
-|------------|-|--------------------------------------------|
-| `OCR识别`    |✅| 返回图片字符串                                    |
-| `数学计算`     |✅| 返回计算结果                                     |
-| `缺口滑块`     |✅| 返回坐标                                       |
-| `阴影滑块`     |✅| 返回坐标                                       |
-| `图标点选`     |✅| 侦测图标位置 或 按序返回坐标                            |
-| `文字点选`     |✅| 侦测文字位置 或 按序返回坐标                            |
+| 类型         | 状态 | 描述                                    |
+|------------|-|---------------------------------------|
+| `OCR识别`    |✅| 返回图片字符串                               |
+| `数学计算`     |✅| 返回计算结果                                |
+| `缺口滑块`     |✅| 返回坐标                                  |
+| `阴影滑块`     |✅| 返回坐标                                  |
+| `图标点选`     |✅| 侦测图标位置 或 按序返回坐标                       |
+| `文字点选`     |✅| 侦测文字位置 或 按序返回坐标                       |
+| `相似对比`     |✅| 图片中文字的相似度对比                           |
 | `WebApi服务` | ✅ | https://github.com/81NewArk/AntiCAP-WebApi |
 
 
@@ -84,6 +85,9 @@ if __name__ == '__main__':
 
     # 阴影滑块
     result = Atc.Slider_Comparison(target_base64="",background_base64="")
+    
+    # 图像相似度对比  对比图片中的文字
+    result= Atc.compare_image_similarity(image1_base64="", image2_base64="")
 
     # 输出结果
     print(result)
@@ -95,7 +99,7 @@ if __name__ == '__main__':
 
 <div align="center">
 
-<img src="https://img.picui.cn/free/2025/05/30/6839b3dd23a26.png" alt="QQGroup" width="200" height="200">
+<img src="https://free.picui.cn/free/2025/07/04/6867f1907d1a0.png" alt="QQGroup" width="200" height="200">
 
 </div>
 
@@ -104,8 +108,8 @@ if __name__ == '__main__':
 
 <div align="center">
 
-<img src="https://img.picui.cn/free/2025/05/30/6839b433087a7.png" alt="Ali" width="200" height="200">
-<img src="https://img.picui.cn/free/2025/05/30/6839b451d9d97.png" alt="Wx" width="200" height="200">
+<img src="https://free.picui.cn/free/2025/07/04/6867efd0bd67e.png" alt="Ali" width="200" height="200">
+<img src="https://free.picui.cn/free/2025/07/04/6867efd0d7cbb.png" alt="Wx" width="200" height="200">
 
 </div>
 
@@ -117,7 +121,7 @@ if __name__ == '__main__':
 
 <div align="center">
 
-<img src="https://img.picui.cn/free/2025/05/30/6839b2cedf6c7.png" width="200" height="200">
+<img src="https://free.picui.cn/free/2025/07/04/6867f0684ff6e.png" width="200" height="200">
 
 <strong>https://github.com/81NewArk/AntiCAP_trainer</strong>
 
